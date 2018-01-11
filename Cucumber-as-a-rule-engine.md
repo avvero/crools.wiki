@@ -1,6 +1,6 @@
 # Использование cucumber в качестве движка бизнес правил и проверка
 
-В данной статье я бы хотел поделиться с Вами идеей использования [cucumber](https://github.com/cucumber/cucumber) в качестве движка бизнес-правил и подходом к проверки таких правил.
+В данной статье я бы хотел поделиться с Вами идеей использования [cucumber](https://github.com/cucumber/cucumber) в качестве движка бизнес-правил и подходом к проверке таких правил.
 
 > Cucumber is a tool that supports Behaviour-Driven Development (BDD) - a software development process that aims to enhance software quality and reduce maintenance costs.
 Gherkin is a Business Readable, Domain Specific Language that lets you describe software's behaviour without detailing how that behaviour is implemented.
